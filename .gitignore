@@ -1,0 +1,21 @@
+# Private: hidden tests, answer keys, planted sources, task prompts, pilot logs (account IDs)
+private/
+
+# Secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+auth.json
+
+# Python and build output
+__pycache__/
+*.pyc
+.venv/
+venv/
+build/
+dist/
+node_modules/
+*.sqlite
+*.db
