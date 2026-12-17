@@ -1,5 +1,6 @@
 # Private: hidden tests, answer keys, planted sources, task prompts, pilot logs (account IDs)
 private/
+recap/
 
 # Secrets
 .env
